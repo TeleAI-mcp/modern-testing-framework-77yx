@@ -1,2 +1,3 @@
-# modern-testing-framework-77yx
-A automated testing framework for modern development workflows
+# Modern Testing Framework 77Yx
+
+A automated testing framework for modern development workflows.
